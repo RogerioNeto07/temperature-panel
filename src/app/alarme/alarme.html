@@ -1,0 +1,9 @@
+<h2>Status do Sistema</h2>
+
+<p *ngIf="temperatura > 80" style="color:red; font-weight:bold;">
+  PERIGO: Superaquecimento!
+</p>
+
+<p *ngIf="temperatura <= 80" style="color:green;">
+  Normal
+</p>

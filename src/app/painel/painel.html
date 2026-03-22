@@ -1,0 +1,10 @@
+<h1>Painel de Controle de Temperatura</h1>
+
+<p>Temperatura atual: {{ temperatura }} °C</p>
+
+<button (click)="aquecer()">Aquecer (+10)</button>
+<button (click)="esfriar()">Esfriar (-10)</button>
+
+<hr>
+
+<app-alarme [temperatura]="temperatura"></app-alarme>

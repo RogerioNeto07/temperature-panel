@@ -1,0 +1,22 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { PainelComponent } from './painel';
+
+describe('Painel', () => {
+  let component: PainelComponent;
+  let fixture: ComponentFixture<PainelComponent>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [PainelComponent],
+    }).compileComponents();
+
+    fixture = TestBed.createComponent(PainelComponent);
+    component = fixture.componentInstance;
+    await fixture.whenStable();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});
